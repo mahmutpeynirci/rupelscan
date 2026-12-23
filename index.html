@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="tr" data-active-lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RupelScan — Offline Smart Document Scanner</title>
+  <meta name="description" content="RupelScan: Privacy-first, offline smart document scanner with on-device AI + OpenCV edge detection, offline OCR, searchable A4 PDF, and optional Google Drive Safe Vault backup." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="RupelScan Logo" />
+        <span>RupelScan</span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="active">
+            <span data-lang="tr">Ana Sayfa</span>
+            <span data-lang="en">Home</span>
+            <span data-lang="ku">Sereke</span>
+          </a>
+          <a href="privacy.html">
+            <span data-lang="tr">Gizlilik Politikası</span>
+            <span data-lang="en">Privacy Policy</span>
+            <span data-lang="ku">Polîtîkaya Nepenîtiyê</span>
+          </a>
+          <a href="mailto:dilbirinboti@gmail.com">
+            <span data-lang="tr">İletişim</span>
+            <span data-lang="en">Contact</span>
+            <span data-lang="ku">Têkilî</span>
+          </a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ku" aria-pressed="false">KU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <img class="hero-icon" src="assets/icon.png" alt="RupelScan App Icon" />
+        <div>
+          <div class="badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span data-lang="tr">Çevrimdışı • Gizlilik Odaklı • Reklamsız</span>
+            <span data-lang="en">Offline-First • Privacy-Focused • Ad-Free</span>
+            <span data-lang="ku">Bê Înternet • Nepenîparêz • Bê Reklam</span>
+          </div>
+
+          <div data-lang="tr">
+            <h1>Belgelerinizi saniyeler içinde tarayın, aranabilir PDF'e dönüştürün.</h1>
+            <p class="lead">
+              RupelScan, tamamen cihazınızda çalışan AI + OpenCV destekli akıllı belge tarayıcısıdır.
+              Gölge temizleme, çevrimdışı OCR metin tanıma, klasör arşivi ve isteğe bağlı Google Drive Güvenli Kasa yedeklemesi tek uygulamada.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="privacy.html">Gizlilik Politikasını Oku</a>
+              <a class="btn btn-secondary" href="mailto:dilbirinboti@gmail.com">Destek &amp; İletişim</a>
+            </div>
+          </div>
+
+          <div data-lang="en">
+            <h1>Scan documents in seconds and turn them into searchable PDFs.</h1>
+            <p class="lead">
+              RupelScan is an offline-first smart document scanner powered by on-device AI and OpenCV.
+              Shadow removal, offline OCR text recognition, folder archiving, and optional Google Drive Safe Vault backup — all in one clean app.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="privacy.html">Read Privacy Policy</a>
+              <a class="btn btn-secondary" href="mailto:dilbirinboti@gmail.com">Support &amp; Contact</a>
+            </div>
+          </div>
+
+          <div data-lang="ku">
+            <h1>Belgeyên xwe di çirkeyan de bixwînin û bikin PDF'ên lêgerînbar.</h1>
+            <p class="lead">
+              RupelScan sepaneke jîr a skankirina belgeyan e ku bi temamî li ser cîhaza we bê înternet dixebite.
+              Paqijkirina siyê, naskirina nivîsê (OCR) bê înternet, arşîva peldankan û hilanîna vebijarkî ya Google Drive di yek sepanê de.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="privacy.html">Polîtîkaya Nepenîtiyê Bixwîne</a>
+              <a class="btn btn-secondary" href="mailto:dilbirinboti@gmail.com">Piştgirî &amp; Têkilî</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="trust-box">
+        <div class="trust-item">
+          <div data-lang="tr">
+            <strong>%100 Cihaz İçi İşleme</strong>
+            <span>Tarama, kırpma, filtreleme ve OCR işlemleri telefonunuzun dışına çıkmaz.</span>
+          </div>
+          <div data-lang="en">
+            <strong>100% On-Device Processing</strong>
+            <span>Scanning, cropping, enhancement, and OCR never leave your phone.</span>
+          </div>
+          <div data-lang="ku">
+            <strong>%100 Li Ser Cîhazê</strong>
+            <span>Skankirin, birrîn, fîltre û OCR qet ji telefona we dernakevin.</span>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div data-lang="tr">
+            <strong>Sıfır Sunucu, Sıfır Takip</strong>
+            <span>Geliştirici sunucusu, reklam SDK'sı veya kullanıcı izleme aracı içermez.</span>
+          </div>
+          <div data-lang="en">
+            <strong>Zero Servers, Zero Tracking</strong>
+            <span>No developer backend servers, no ad SDKs, and no behavioral tracking.</span>
+          </div>
+          <div data-lang="ku">
+            <strong>Bê Server, Bê Şopandin</strong>
+            <span>Serverên pêşdebir, reklam an jî amûrên şopandina bikarhêneran tune ne.</span>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div data-lang="tr">
+            <strong>İsteğe Bağlı Google Drive Kasası</strong>
+            <span>Yalnızca kendi oluşturduğu <code>RupelScan/</code> klasörüne kısıtlı erişimle yedekler.</span>
+          </div>
+          <div data-lang="en">
+            <strong>Optional Google Drive Vault</strong>
+            <span>Backs up only to its own <code>RupelScan/</code> folder using minimal restricted scopes.</span>
+          </div>
+          <div data-lang="ku">
+            <strong>Kasaya Vebijarkî ya Google Drive</strong>
+            <span>Tenê di peldanka xwe ya <code>RupelScan/</code> de bi destûrên sînorkirî hilîne.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div data-lang="tr">
+        <h2 class="section-title">Öne Çıkan Özellikler</h2>
+        <p class="section-sub">Hızlı, net ve güvenilir belge yönetimi için tasarlandı.</p>
+      </div>
+      <div data-lang="en">
+        <h2 class="section-title">Key Features</h2>
+        <p class="section-sub">Crafted for fast, crisp, and dependable document management.</p>
+      </div>
+      <div data-lang="ku">
+        <h2 class="section-title">Taybetmendiyên Sereke</h2>
+        <p class="section-sub">Ji bo rêveberiya bilez, zelal û ewle ya belgeyan hatiye sêwirandin.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📷</div>
+          <div data-lang="tr">
+            <h3>AI + OpenCV Akıllı Kamera</h3>
+            <p>Tek Sayfa, Çoklu Sayfa (Batch), Kimlik/Kart (Ön+Arka A4 yerleşim) ve SureScan 3× seri çekim ile canlı kenar algılama.</p>
+          </div>
+          <div data-lang="en">
+            <h3>AI + OpenCV Smart Camera</h3>
+            <p>Single Page, Batch, ID/Card (Front+Back on A4), and SureScan 3× burst mode with real-time edge detection.</p>
+          </div>
+          <div data-lang="ku">
+            <h3>Kameraya Jîr a AI + OpenCV</h3>
+            <p>Yek Rûpel, Pir-Rûpel, Nasname/Kart (Pêş+Paş li ser A4) û SureScan 3× bi dîtina zindî ya qeraxan.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✨</div>
+          <div data-lang="tr">
+            <h3>Gölge Temizleme &amp; Tahribatsız Kırpma</h3>
+            <p>Arka Plan Bölme algoritması, Renkli / Siyah-Beyaz / Fotoğraf filtreleri, 1–5 kontrast ayarı ve 2× büyüteçli yeniden kırpma.</p>
+          </div>
+          <div data-lang="en">
+            <h3>Shadow Removal &amp; Non-Destructive Crop</h3>
+            <p>Background division shadow cleanup, Color / B&amp;W / Photo filters, 1–5 contrast tuning, and 2× loupe re-cropping anytime.</p>
+          </div>
+          <div data-lang="ku">
+            <h3>Paqijkirina Siyê &amp; Birrîna Bê Zerar</h3>
+            <p>Paqijkirina siyê, fîltreyên Rengîn / Reş-Spî / Wêne, mîhenga kontrastê 1–5 û birrîna bi mezinahiya 2×.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔍</div>
+          <div data-lang="tr">
+            <h3>Çevrimdışı OCR &amp; Aranabilir PDF</h3>
+            <p>Google ML Kit ile çevrimdışı metin tanıma, SQLite FTS5 tam metin arama ve görünmez metin katmanlı A4 PDF dışa aktarma.</p>
+          </div>
+          <div data-lang="en">
+            <h3>Offline OCR &amp; Searchable PDF</h3>
+            <p>On-device Google ML Kit text recognition, instant SQLite FTS5 full-text search, and searchable A4 PDF export.</p>
+          </div>
+          <div data-lang="ku">
+            <h3>OCR Bê Înternet &amp; PDF'a Lêgerînbar</h3>
+            <p>Naskirina nivîsê bi Google ML Kit bê înternet, lêgerîna tevahî ya nivîsê (FTS5) û derxistina PDF'a A4 a lêgerînbar.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <div data-lang="tr">
+            <h3>Hedef Boyutlu PDF/JPG Sıkıştırma</h3>
+            <p>4 sıkıştırma modu ve ikili arama (binary-search) Hedef Boyut çözücüsü ile e-posta ve başvuru sistemlerinin boyut limitlerine tam uyum.</p>
+          </div>
+          <div data-lang="en">
+            <h3>Target-Size PDF/JPG Compression</h3>
+            <p>4 compression modes plus a binary-search Target Size solver so your files always fit strict email or portal limits.</p>
+          </div>
+          <div data-lang="ku">
+            <h3>Guvêşandina PDF/JPG bi Mezinahiya Armanc</h3>
+            <p>4 modên guvêşandinê û çareserkerê Mezinahiya Armanc da ku pelên we li sînorên e-peyam û portalan werin.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">☁️</div>
+          <div data-lang="tr">
+            <h3>Google Drive Güvenli Kasa</h3>
+            <p>İsteğe bağlı otomatik yedekleme (Wi-Fi / Şarj / Mobil kuralları), telefondan silinenleri Drive'da koruma ve tek dokunuşla doğrulama.</p>
+          </div>
+          <div data-lang="en">
+            <h3>Google Drive Safe Vault</h3>
+            <p>Optional auto-backup (Wi-Fi / Charging / Mobile policies), deletion protection on Drive, and one-tap verify-missing sync.</p>
+          </div>
+          <div data-lang="ku">
+            <h3>Kasaya Ewle ya Google Drive</h3>
+            <p>Hilanîna xweser a vebijarkî (Wi-Fi / Şarj / Mobîl), parastina belgeyên jêbirî li ser Drive û piştrastkirina bi yek destlêdanê.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🌍</div>
+          <div data-lang="tr">
+            <h3>Çoklu Dil &amp; 4+1 Tema</h3>
+            <p>Türkçe, Kurdî (Kurmancî) ve İngilizce arayüz desteği; Warm Ivory Forest, Cobalt, Deep Slate Emerald ve Darkroom Amber temaları.</p>
+          </div>
+          <div data-lang="en">
+            <h3>Multilingual &amp; 4+1 Themes</h3>
+            <p>Full Turkish, Kurdish (Kurmanji), and English support with Warm Ivory Forest, Cobalt, Deep Slate Emerald, and Darkroom Amber themes.</p>
+          </div>
+          <div data-lang="ku">
+            <h3>Pir-Zimanî &amp; 4+1 Tema</h3>
+            <p>Piştgiriya Kurdî (Kurmancî), Tirkî û Îngilîzî bi temayên Warm Ivory Forest, Cobalt, Deep Slate Emerald û Darkroom Amber.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year">2026</span> RupelScan</div>
+      <div class="footer-links">
+        <a href="privacy.html">
+          <span data-lang="tr">Gizlilik Politikası</span>
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="ku">Polîtîkaya Nepenîtiyê</span>
+        </a>
+        <a href="mailto:dilbirinboti@gmail.com">dilbirinboti@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const supported = ['tr', 'en', 'ku'];
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      const saved = localStorage.getItem('rupelscan_lang');
+      const browserLang = (navigator.language || 'tr').slice(0, 2).toLowerCase();
+      let current = supported.includes(urlLang)
+        ? urlLang
+        : supported.includes(saved)
+          ? saved
+          : supported.includes(browserLang)
+            ? browserLang
+            : 'tr';
+
+      function applyLang(lang) {
+        document.documentElement.setAttribute('data-active-lang', lang);
+        document.documentElement.setAttribute('lang', lang);
+        localStorage.setItem('rupelscan_lang', lang);
+        document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-set-lang') === lang ? 'true' : 'false');
+        });
+      }
+
+      applyLang(current);
+      document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLang(btn.getAttribute('data-set-lang'));
+        });
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>

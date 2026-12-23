@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="tr" data-active-lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RupelScan — Privacy Policy / Gizlilik Politikası</title>
+  <meta name="description" content="Official Privacy Policy for RupelScan (com.rupelscan.rupel) — offline document scanner with optional Google Drive Safe Vault backup." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="RupelScan Logo" />
+        <span>RupelScan</span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">
+            <span data-lang="tr">Ana Sayfa</span>
+            <span data-lang="en">Home</span>
+            <span data-lang="ku">Sereke</span>
+          </a>
+          <a href="privacy.html" class="active">
+            <span data-lang="tr">Gizlilik Politikası</span>
+            <span data-lang="en">Privacy Policy</span>
+            <span data-lang="ku">Polîtîkaya Nepenîtiyê</span>
+          </a>
+          <a href="mailto:dilbirinboti@gmail.com">
+            <span data-lang="tr">İletişim</span>
+            <span data-lang="en">Contact</span>
+            <span data-lang="ku">Têkilî</span>
+          </a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ku" aria-pressed="false">KU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container doc-wrap">
+    <article class="doc-card">
+      <!-- TURKISH -->
+      <div data-lang="tr">
+        <h1>Gizlilik Politikası</h1>
+        <div class="doc-meta">
+          <div><strong>Uygulama:</strong> RupelScan (<code>com.rupelscan.rupel</code>)</div>
+          <div><strong>Son Güncelleme:</strong> 23 Aralık 2026</div>
+          <div><strong>İletişim:</strong> <a href="mailto:dilbirinboti@gmail.com">dilbirinboti@gmail.com</a></div>
+        </div>
+
+        <div class="callout">
+          <strong>Özet:</strong> RupelScan çevrimdışı öncelikli bir belge tarayıcısıdır. Taradığınız belgeler, fotoğraflar ve OCR metinleri cihazınızda kalır; geliştirici sunucularına gönderilmez, satılmaz ve reklam amacıyla kullanılmaz. Google Drive yedeklemesi tamamen isteğe bağlıdır.
+        </div>
+
+        <h2>1. Genel Yaklaşım ve Veri Toplama</h2>
+        <p>
+          RupelScan, kişisel verilerinizi toplayan veya saklayan herhangi bir geliştirici sunucusu kullanmaz.
+          Uygulama içerisinde reklam ağı, analiz/telemetri SDK'sı veya üçüncü taraf kullanıcı takip aracı bulunmaz.
+          Hesap oluşturmadan tüm temel tarama, kırpma, filtreleme, OCR ve PDF oluşturma özelliklerini tamamen çevrimdışı kullanabilirsiniz.
+        </p>
+
+        <h2>2. Kamera ve Fotoğraf Erişimi</h2>
+        <ul>
+          <li><strong>Kamera İzni (<code>android.permission.CAMERA</code>):</strong> Yalnızca siz belge taramak için kamerayı açtığınızda kullanılır. Çekilen görüntüler doğrudan cihazınızda işlenir ve yerel depolamanıza kaydedilir.</li>
+          <li><strong>Galeriden İçe Aktarma:</strong> Yalnızca sizin seçtiğiniz fotoğraflara sistem seçicisi aracılığıyla erişilir; tüm galerinize arka planda erişilmez.</li>
+        </ul>
+
+        <h2>3. Cihaz İçi Yapay Zeka ve Çevrimdışı OCR</h2>
+        <p>
+          Belge kenar algılama (AI segmentasyon + OpenCV), perspektif düzeltme, gölge temizleme ve metin tanıma (Google ML Kit Text Recognition) işlemlerinin tamamı <strong>cihaz içinde (on-device)</strong> gerçekleştirilir. Taranan belgeler veya çıkarılan metinler işlenmek üzere hiçbir harici sunucuya yüklenmez.
+        </p>
+
+        <h2>4. İsteğe Bağlı Google Hesabı ile Giriş ve Google Drive Yedekleme</h2>
+        <p>
+          Belgelerinizi kendi Google Drive hesabınıza yedeklemeyi tercih ederseniz, RupelScan Google OAuth 2.0 üzerinden yalnızca aşağıdaki iki kısıtlı izni talep eder:
+        </p>
+        <ul>
+          <li><code>https://www.googleapis.com/auth/drive.file</code>: Yalnızca RupelScan tarafından oluşturulan PDF belgelerini ve klasörleri kendi Drive'ınızdaki görünür <code>RupelScan/</code> klasörüne kaydetmek ve yönetmek için kullanılır. RupelScan, Google Drive'ınızdaki diğer hiçbir dosya veya klasörü göremez, okuyamaz veya değiştiremez.</li>
+          <li><code>https://www.googleapis.com/auth/drive.appdata</code>: Klasör yapısını ve senkronizasyon eşleşmelerini korumak amacıyla gizli uygulama veri alanında küçük bir manifest dosyası (<code>rupelscan_manifest.json</code>) tutmak için kullanılır.</li>
+        </ul>
+        <p>
+          Google hesabınızla giriş yaptığınızda görünen e-posta adresi ve profil bilgisi yalnızca bağlı hesabı uygulama arayüzünde göstermek için yerel olarak kullanılır; üçüncü taraflarla paylaşılmaz.
+        </p>
+        <div class="callout">
+          <strong>Google API Kullanıcı Verileri Politikası Uyumu (Limited Use):</strong> RupelScan'in Google API'lerinden aldığı bilgilerin kullanımı ve başka uygulamalara aktarımı, Sınırlı Kullanım (Limited Use) gereksinimleri dahil olmak üzere
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>
+          ile tam uyumludur. Google Drive verileriniz asla reklam, profilleme, üçüncü taraf paylaşımı veya yapay zeka/makine öğrenimi modeli eğitimi için kullanılmaz.
+        </div>
+
+        <h2>5. Veri Saklama, Güvenlik ve Silme</h2>
+        <ul>
+          <li><strong>Yerel Veriler:</strong> Taranan sayfalar, PDF'ler ve OCR arama indeksi (SQLite FTS5) yalnızca cihazınızın uygulama depolama alanında saklanır. Belgeleri uygulama içinden (ve Çöp Kutusu'ndan) kalıcı olarak silebilir veya uygulamayı kaldırarak tüm yerel verileri temizleyebilirsiniz.</li>
+          <li><strong>Google Drive Verileri:</strong> Uygulama içindeki <em>Ayarlar → Google Drive</em> ekranından bağlantıyı dilediğiniz zaman kesebilirsiniz. Drive'daki yedeklerinizi dilediğiniz zaman Google Drive içindeki <code>RupelScan/</code> klasöründen silebilir ve uygulamanın erişim yetkisini
+            <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Hesap İzinleri</a> sayfasından iptal edebilirsiniz.</li>
+        </ul>
+
+        <h2>6. Paylaşım ve Üçüncü Taraf Uygulamalar</h2>
+        <p>
+          Bir belgeyi e-posta, mesajlaşma veya başka bir uygulamayla paylaşmayı seçtiğinizde, Android'in sistem paylaşım arayüzü aracılığıyla yalnızca seçtiğiniz dosya ilgili hedef uygulamaya aktarılır.
+        </p>
+
+        <h2>7. Çocukların Gizliliği</h2>
+        <p>
+          RupelScan, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Herhangi bir geliştirici sunucusunda kişisel kullanıcı verisi tutulmamaktadır.
+        </p>
+
+        <h2>8. Politikadaki Değişiklikler</h2>
+        <p>
+          Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncellemeler bu sayfada yayınlanır ve üst kısımdaki "Son Güncelleme" tarihi revize edilir.
+        </p>
+
+        <h2>9. İletişim</h2>
+        <p>
+          Gizlilik politikası veya verilerinizle ilgili her türlü soru ve talebiniz için bizimle iletişime geçebilirsiniz:
+          <a href="mailto:dilbirinboti@gmail.com">dilbirinboti@gmail.com</a>
+        </p>
+      </div>
+
+      <!-- ENGLISH -->
+      <div data-lang="en">
+        <h1>Privacy Policy</h1>
+        <div class="doc-meta">
+          <div><strong>App:</strong> RupelScan (<code>com.rupelscan.rupel</code>)</div>
+          <div><strong>Last Updated:</strong> December 23, 2026</div>
+          <div><strong>Contact:</strong> <a href="mailto:dilbirinboti@gmail.com">dilbirinboti@gmail.com</a></div>
+        </div>
+
+        <div class="callout">
+          <strong>Summary:</strong> RupelScan is an offline-first document scanner. Your scanned documents, images, and OCR text stay on your device; they are never sent to developer servers, never sold, and never used for advertising. Google Drive backup is completely optional.
+        </div>
+
+        <h2>1. Overview and Data Collection</h2>
+        <p>
+          RupelScan does not operate any developer backend server that collects or stores your personal data.
+          The app contains no advertising networks, no analytics/telemetry SDKs, and no third-party tracking tools.
+          All core features — scanning, cropping, image enhancement, OCR, and searchable PDF creation — work completely offline without creating an account.
+        </p>
+
+        <h2>2. Camera and Photo Access</h2>
+        <ul>
+          <li><strong>Camera Permission (<code>android.permission.CAMERA</code>):</strong> Used solely when you actively open the camera to scan documents. Captured images are processed directly on your device and saved locally.</li>
+          <li><strong>Gallery Import:</strong> Accessed only for the specific images you explicitly choose via the system photo picker; the app does not scan or read your photo library in the background.</li>
+        </ul>
+
+        <h2>3. On-Device AI and Offline OCR</h2>
+        <p>
+          Document edge detection (AI segmentation + OpenCV), perspective correction, shadow cleanup, and optical character recognition (Google ML Kit Text Recognition) all run <strong>100% on-device</strong>. Scanned documents and extracted text are never uploaded to external servers for processing.
+        </p>
+
+        <h2>4. Optional Google Sign-In and Google Drive Backup</h2>
+        <p>
+          If you choose to back up your documents to your own Google Drive account, RupelScan requests only the following two minimal, restricted OAuth 2.0 scopes:
+        </p>
+        <ul>
+          <li><code>https://www.googleapis.com/auth/drive.file</code>: Used exclusively to create and manage PDFs and folders created by RupelScan inside a visible <code>RupelScan/</code> folder in your Google Drive. RupelScan cannot view, read, modify, or delete any other files or folders in your Google Drive.</li>
+          <li><code>https://www.googleapis.com/auth/drive.appdata</code>: Used to store a small sync manifest (<code>rupelscan_manifest.json</code>) in the hidden app data folder so your folder tree and backup state can be restored across devices.</li>
+        </ul>
+        <p>
+          Your Google account email address and basic profile display name are used locally only to show which account is connected in the app interface and are never shared with third parties.
+        </p>
+        <div class="callout">
+          <strong>Google API Services User Data Policy (Limited Use):</strong> RupelScan's use and transfer to any other app of information received from Google APIs will adhere to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the Limited Use requirements. Your Google Drive data is never used for advertising, profiling, third-party sharing, or training AI/ML models.
+        </div>
+
+        <h2>5. Data Storage, Security, and Deletion</h2>
+        <ul>
+          <li><strong>Local Data:</strong> Scanned pages, PDFs, and the full-text OCR index (SQLite FTS5) are stored exclusively in your device's private app storage. You can permanently delete documents inside the app (and its Trash) or remove all local data by uninstalling the app or clearing app storage.</li>
+          <li><strong>Google Drive Data:</strong> You can disconnect Google Drive at any time from <em>Settings → Google Drive</em> inside the app. You may delete your backed-up files directly from the <code>RupelScan/</code> folder in Google Drive and revoke app access anytime at
+            <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.</li>
+        </ul>
+
+        <h2>6. Sharing with Third-Party Apps</h2>
+        <p>
+          When you choose to share a document (e.g., via email or messaging apps), only the file you select is passed to the target app through Android's standard share sheet.
+        </p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          RupelScan does not knowingly collect personal information from children under the age of 13. No personal user data is stored on any developer server.
+        </p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date.
+        </p>
+
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions or requests regarding this Privacy Policy or your data, please contact us at:
+          <a href="mailto:dilbirinboti@gmail.com">dilbirinboti@gmail.com</a>
+        </p>
+      </div>
+
+      <!-- KURDISH (KURMANJI) -->
+      <div data-lang="ku">
+        <h1>Polîtîkaya Nepenîtiyê</h1>
+        <div class="doc-meta">
+          <div><strong>Sepan:</strong> RupelScan (<code>com.rupelscan.rupel</code>)</div>
+          <div><strong>Nûkirina Dawî:</strong> 23 Kanûna Pêşîn 2026</div>
+          <div><strong>Têkilî:</strong> <a href="mailto:dilbirinboti@gmail.com">dilbirinboti@gmail.com</a></div>
+        </div>
+
+        <div class="callout">
+          <strong>Kurte:</strong> RupelScan sepaneke skankirina belgeyan e ku bê înternet dixebite. Belge, wêne û nivîsên OCR li ser cîhaza we dimînin; qet ji serverên pêşdebir re nayên şandin, nayên firotin û ji bo reklaman nayên bikaranîn. Hilanîna Google Drive bi temamî vebijarkî ye.
+        </div>
+
+        <h2>1. Nêrîna Giştî û Berhevkirina Daneyan</h2>
+        <p>
+          RupelScan tu servereke pêşdebir bi kar nayîne ku daneyên we yên kesane berhev bike an hilîne.
+          Di sepanê de reklam, SDK'yên analîtîkê an jî amûrên şopandina aliyên sêyemîn tune ne.
+          Hûn dikarin bê çêkirina hesab hemû taybetmendiyên skankirin, birrîn, fîltre, OCR û çêkirina PDF'ê bi temamî bê înternet bi kar bînin.
+        </p>
+
+        <h2>2. Destûra Kamera û Wêneyan</h2>
+        <ul>
+          <li><strong>Destûra Kamerayê (<code>android.permission.CAMERA</code>):</strong> Tenê dema ku hûn ji bo skankirina belgeyan kamerayê vedikin tê bikaranîn. Wêneyên girtî rasterast li ser cîhaza we tên hilberandin û hilanîn.</li>
+          <li><strong>Anîna ji Galeriyê:</strong> Tenê wêneyên ku hûn bi xwe bi hilbijêrê pergalê hildibijêrin tên xwendin; galeriya we di paşxaneyê de nayê kontrolkirin.</li>
+        </ul>
+
+        <h2>3. Zîrekiya Çêkirî û OCR li Ser Cîhazê</h2>
+        <p>
+          Dîtina qeraxên belgeyê (AI + OpenCV), rastkirina perspektîfê, paqijkirina siyê û naskirina nivîsê (Google ML Kit Text Recognition) hemû <strong>li ser cîhaza we</strong> pêk tên. Belgeyên skankirî ji bo hilberandinê ji tu servereke derve re nayên barkirin.
+        </p>
+
+        <h2>4. Têketina Vebijarkî ya Google û Hilanîna Google Drive</h2>
+        <p>
+          Heke hûn bixwazin belgeyên xwe di hesabê xwe yê Google Drive de hilînin, RupelScan bi rêya Google OAuth 2.0 tenê van du destûrên sînorkirî dixwaze:
+        </p>
+        <ul>
+          <li><code>https://www.googleapis.com/auth/drive.file</code>: Tenê ji bo hilanîn û birêvebirina PDF û peldankên ku ji aliyê RupelScan ve di peldanka <code>RupelScan/</code> ya Google Drive'a we de hatine çêkirin. RupelScan nikare tu pel an peldankên din ên Drive'a we bibîne, bixwîne an biguherîne.</li>
+          <li><code>https://www.googleapis.com/auth/drive.appdata</code>: Ji bo hilanîna pelê piçûk ê manîfestê (<code>rupelscan_manifest.json</code>) di qada veşartî ya sepanê de, da ku avahiya peldankên we li ser cîhazên din were vegerandin.</li>
+        </ul>
+        <p>
+          Navnîşana e-peyamê ya hesabê we yê Google tenê li ser cîhazê ji bo nîşandana hesabê girêdayî tê bikaranîn û bi aliyên sêyemîn re nayê parvekirin.
+        </p>
+        <div class="callout">
+          <strong>Lihevhatina bi Polîtîkaya Daneyên Bikarhêner a Google API (Limited Use):</strong> Bikaranîna agahiyên ku RupelScan ji Google API'yan werdigire bi temamî li gorî
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>
+          û mercên Bikaranîna Sînorkirî (Limited Use) ye. Daneyên we yên Google Drive qet ji bo reklam, parvekirina aliyên sêyemîn an perwerdekirina modelên AI nayên bikaranîn.
+        </div>
+
+        <h2>5. Hilanîn, Ewlehî û Jêbirina Daneyan</h2>
+        <ul>
+          <li><strong>Daneyên Herêmî:</strong> Rûpelên skankirî, PDF û îndeksa lêgerîna OCR (SQLite FTS5) tenê di hilanîna taybet a sepanê ya li ser cîhaza we de tên parastin. Hûn dikarin belgeyan di hundirê sepanê de jê bibin an bi rakirina sepanê hemû daneyên herêmî paqij bikin.</li>
+          <li><strong>Daneyên Google Drive:</strong> Hûn dikarin her dem ji <em>Mîheng → Google Drive</em> girêdanê qut bikin, pelên xwe ji peldanka <code>RupelScan/</code> a Drive jê bibin û destûra sepanê ji rûpela
+            <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Destûrên Hesabê Google</a> betal bikin.</li>
+        </ul>
+
+        <h2>6. Parvekirina bi Sepanên Din re</h2>
+        <p>
+          Dema hûn belgeyeke xwe bi e-peyam an sepanên peyaman re parve dikin, tenê pelê ku we hilbijartiye bi rêya menuya parvekirinê ya Android'ê ji sepana bijartî re tê şandin.
+        </p>
+
+        <h2>7. Nepenîtiya Zarokan</h2>
+        <p>
+          RupelScan bi zanebûn tu daneyên kesane ji zarokên di bin 13 saliyê de berhev nake û li ser tu serverekê daneyên bikarhêneran nahilîne.
+        </p>
+
+        <h2>8. Guhertinên Polîtîkayê</h2>
+        <p>
+          Ev Polîtîkaya Nepenîtiyê dibe ku carinan were nûkirin. Hemû guhertin li ser vê rûpelê tên weşandin û dîroka "Nûkirina Dawî" tê rojanekirin.
+        </p>
+
+        <h2>9. Têkilî</h2>
+        <p>
+          Ji bo her pirs an daxwazekê derbarê vê polîtîkayê de hûn dikarin bi me re têkilî daynin:
+          <a href="mailto:dilbirinboti@gmail.com">dilbirinboti@gmail.com</a>
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year">2026</span> RupelScan</div>
+      <div class="footer-links">
+        <a href="index.html">
+          <span data-lang="tr">Ana Sayfa</span>
+          <span data-lang="en">Home</span>
+          <span data-lang="ku">Sereke</span>
+        </a>
+        <a href="mailto:dilbirinboti@gmail.com">dilbirinboti@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const supported = ['tr', 'en', 'ku'];
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      const saved = localStorage.getItem('rupelscan_lang');
+      const browserLang = (navigator.language || 'tr').slice(0, 2).toLowerCase();
+      let current = supported.includes(urlLang)
+        ? urlLang
+        : supported.includes(saved)
+          ? saved
+          : supported.includes(browserLang)
+            ? browserLang
+            : 'tr';
+
+      function applyLang(lang) {
+        document.documentElement.setAttribute('data-active-lang', lang);
+        document.documentElement.setAttribute('lang', lang);
+        localStorage.setItem('rupelscan_lang', lang);
+        document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-set-lang') === lang ? 'true' : 'false');
+        });
+      }
+
+      applyLang(current);
+      document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLang(btn.getAttribute('data-set-lang'));
+        });
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
